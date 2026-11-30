@@ -59,7 +59,6 @@ header{
     background-color: rgba(20, 0, 0, 0.884);
 }
 
-/* Added styles for Logo, Cards, and Footer */
 
 .logo img{
     height: 55px;
@@ -147,15 +146,15 @@ footer{
     cursor: pointer;
 }
 
-/* Responsive Media Queries */
 
-@media (min-width: 761px){
+
+@media (min-width: 771px){
     #heroSection{
         background-image: url(hero-desktop.jpg);
     }
 }
 
-@media (max-width: 760px){
+@media (max-width: 770px){
     .productsSection{
         padding: 30px 20px;
     }
@@ -175,4 +174,8 @@ footer{
     .card img{
         height: 220px;
     }
+
+    .logo{
+    padding-left: 20px;
+}
 }
